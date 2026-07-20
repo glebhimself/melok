@@ -6,8 +6,35 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4CF402BE2FE4805900022003 /* OverlayModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF402BD2FE4805900022003 /* OverlayModel.swift */; };
+		4CF402C02FE4806200022003 /* HotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF402BF2FE4806200022003 /* HotKeyManager.swift */; };
+		4CF402C22FE4807200022003 /* OverlayWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF402C12FE4807200022003 /* OverlayWindowController.swift */; };
+		4CF402C42FE4809800022003 /* OverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF402C32FE4809800022003 /* OverlayView.swift */; };
+		4CF402C62FE480A000022003 /* ScreenRegionCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF402C52FE480A000022003 /* ScreenRegionCapture.swift */; };
+		4CF402C82FE480AB00022003 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF402C72FE480AB00022003 /* KeychainStore.swift */; };
+		4CF402CA2FE480B300022003 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF402C92FE480B300022003 /* SettingsView.swift */; };
+		4CF402CC2FE480CC00022003 /* OpenAIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF402CB2FE480CC00022003 /* OpenAIClient.swift */; };
+		4CF402CE2FE487BB00022003 /* CodexAppServerClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF402CD2FE487BB00022003 /* CodexAppServerClient.swift */; };
+		4CF402D02FE487DA00022003 /* MelokAppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF402CF2FE487DA00022003 /* MelokAppDelegate.swift */; };
+		4CF402D22FE489EE00022003 /* FocusedTextEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF402D12FE489EE00022003 /* FocusedTextEditor.swift */; };
+		4CF402D42FE48A9C00022003 /* OverlayWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF402D32FE48A9C00022003 /* OverlayWindow.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		4CA24A4C2FE4787400050D0C /* melok.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = melok.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CF402BD2FE4805900022003 /* OverlayModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayModel.swift; sourceTree = "<group>"; };
+		4CF402BF2FE4806200022003 /* HotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyManager.swift; sourceTree = "<group>"; };
+		4CF402C12FE4807200022003 /* OverlayWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayWindowController.swift; sourceTree = "<group>"; };
+		4CF402C32FE4809800022003 /* OverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayView.swift; sourceTree = "<group>"; };
+		4CF402C52FE480A000022003 /* ScreenRegionCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenRegionCapture.swift; sourceTree = "<group>"; };
+		4CF402C72FE480AB00022003 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		4CF402C92FE480B300022003 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		4CF402CB2FE480CC00022003 /* OpenAIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIClient.swift; sourceTree = "<group>"; };
+		4CF402CD2FE487BB00022003 /* CodexAppServerClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodexAppServerClient.swift; sourceTree = "<group>"; };
+		4CF402CF2FE487DA00022003 /* MelokAppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MelokAppDelegate.swift; sourceTree = "<group>"; };
+		4CF402D12FE489EE00022003 /* FocusedTextEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusedTextEditor.swift; sourceTree = "<group>"; };
+		4CF402D32FE48A9C00022003 /* OverlayWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayWindow.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +61,18 @@
 			children = (
 				4CA24A4E2FE4787400050D0C /* melok */,
 				4CA24A4D2FE4787400050D0C /* Products */,
+				4CF402BD2FE4805900022003 /* OverlayModel.swift */,
+				4CF402BF2FE4806200022003 /* HotKeyManager.swift */,
+				4CF402C12FE4807200022003 /* OverlayWindowController.swift */,
+				4CF402C32FE4809800022003 /* OverlayView.swift */,
+				4CF402C52FE480A000022003 /* ScreenRegionCapture.swift */,
+				4CF402C72FE480AB00022003 /* KeychainStore.swift */,
+				4CF402C92FE480B300022003 /* SettingsView.swift */,
+				4CF402CB2FE480CC00022003 /* OpenAIClient.swift */,
+				4CF402CD2FE487BB00022003 /* CodexAppServerClient.swift */,
+				4CF402CF2FE487DA00022003 /* MelokAppDelegate.swift */,
+				4CF402D12FE489EE00022003 /* FocusedTextEditor.swift */,
+				4CF402D32FE48A9C00022003 /* OverlayWindow.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -119,6 +158,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4CF402CC2FE480CC00022003 /* OpenAIClient.swift in Sources */,
+				4CF402D02FE487DA00022003 /* MelokAppDelegate.swift in Sources */,
+				4CF402CE2FE487BB00022003 /* CodexAppServerClient.swift in Sources */,
+				4CF402C02FE4806200022003 /* HotKeyManager.swift in Sources */,
+				4CF402BE2FE4805900022003 /* OverlayModel.swift in Sources */,
+				4CF402CA2FE480B300022003 /* SettingsView.swift in Sources */,
+				4CF402C42FE4809800022003 /* OverlayView.swift in Sources */,
+				4CF402D42FE48A9C00022003 /* OverlayWindow.swift in Sources */,
+				4CF402C22FE4807200022003 /* OverlayWindowController.swift in Sources */,
+				4CF402D22FE489EE00022003 /* FocusedTextEditor.swift in Sources */,
+				4CF402C62FE480A000022003 /* ScreenRegionCapture.swift in Sources */,
+				4CF402C82FE480AB00022003 /* KeychainStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -254,10 +305,9 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = NFC322CD4M;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -286,10 +336,9 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = NFC322CD4M;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
